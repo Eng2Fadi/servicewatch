@@ -1,0 +1,27 @@
+# ServiceWatch — Project TODO
+
+- [x] Define production architecture, secure external-provider configuration, and deployment assumptions.
+- [x] Extend the schema for services, check results, incidents, alert routes, public status pages, and platform settings.
+- [x] Add database relationships and integrity constraints for all monitoring records.
+- [x] Add distinct Owner and Admin roles with server-side authorization checks.
+- [x] Implement HTTP and HTTPS monitoring with status-code, timeout, and response-time capture.
+- [x] Implement TCP monitoring with open-port verification and response-time capture.
+- [x] Add idempotent periodic scheduling for each monitored service without in-process timers.
+- [x] Implement incident creation, recovery detection, duration calculation, and complete event history.
+- [x] Implement configurable Email, Telegram, Discord, and WhatsApp notification adapters.
+- [x] Add secure user-configurable alert routes and service-level alert preferences.
+- [x] Build typed service-management APIs for creating, editing, deleting, pausing, and manually checking services.
+- [x] Build typed dashboard APIs for service status, uptime, performance metrics, charts, and event logs.
+- [x] Build a command-line tool to add services, run manual checks, and display current status.
+- [x] Build the authenticated monitoring dashboard with refined responsive visual design.
+- [x] Build service management, incident history, and notification settings screens.
+- [x] Build a public, unauthenticated shareable Status Page.
+- [x] Add tests for monitoring logic, alert routing, authorization, and public-status visibility.
+- [x] Add open-source documentation, configuration examples, contribution guidance, security policy, and MIT license.
+- [x] Verify the UI on desktop and mobile, run type checks and tests, and resolve defects.
+- [ ] Create the public GitHub repository and publish the initial open-source release.
+- [x] Apply Owner and Admin authorization checks to live monitoring and platform API procedures.
+- [x] Add app-router integration tests for Admin and Owner production access paths.
+- [ ] Deploy the application and activate the platform-managed monitoring schedule from the Owner settings.
+- [x] Add focused integration tests for live service creation, editing, deletion, pause/resume, manual checks, and authorization.
+- [x] Localize the core dashboard, service management, public status page, and shared controls for Arabic RTL use.
